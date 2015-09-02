@@ -18,5 +18,5 @@ Notes:
 * OptFlow needs light! and works properly up to 5m.
 * OptFlow makes use of the VEL-PID (actually only P and I). Good values are P<=5 and I<= 0.020.   
 * LidarLite needs two pins. The I2C interface is not working properly. Therefore I opted for the PWM version. The code is based on the generic sonar code (by jaysonragasa) that can be found in the Multiwii Forum 
-* AltHold makes use of its own PID control loop but uses the standard AltHold PIDs. So be careful when using both modes.
+* AltHold makes use of its own PID control loop (Arduino PID library) but uses the standard AltHold PIDs. So be careful when using both modes (Baro & (Lidar|Sonar).
  
