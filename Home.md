@@ -18,7 +18,7 @@ Notes:
 * OptFlow needs light! and works properly up to 5m.
 * OptFlow makes use of the VEL-PID (actually only P and I). Good values are P<=5 and I<= 0.020.   
 * The I2C interface of the LidarLite sensoris not working properly. The sensor often freezes and needs to be resetted, etc.
-* I opt for the PWM version. This solution is based on the generic sonar code (by jaysonragasa) that can be found in the Multiwii and needs two pins.
+* I opt for the PWM version. This solution is based on the generic sonar code (by jaysonragasa) that can be found in the Multiwii forum. You do need two free pins.
 * AltHold makes use of its own PID control loop but uses the standard AltHold PIDs. So be careful when using both modes (Baro & (Lidar|Sonar).
 * Circle Mode (inspired by the APM flight mode) will yaw the drone at a given speed while holding alt and pos to support panoramic photo shoots
 
